@@ -1,0 +1,4 @@
+pytest
+selenium
+xlrd
+pytest-html
